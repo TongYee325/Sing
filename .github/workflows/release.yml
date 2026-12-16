@@ -2,20 +2,21 @@ name: Build and publish Windows executable
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/release.yml']
+    inputs:
+      tag:
+        description: Existing version tag, e.g. v1.0.0
+        required: true
+        type: string
 
 env:
-  RELEASE_TAG: v1.0.0
+  RELEASE_TAG: ${{ inputs.tag }}
 
 permissions:
   contents: read
 
 jobs:
   release:
-    # Bootstrap the first release once. Subsequent runs must be requested manually.
-    if: github.event_name == 'workflow_dispatch' || github.event.before == '51a43e52e1e557a52d118dd955c0471be75064af'
+    if: github.ref == 'refs/heads/main' && startsWith(inputs.tag, 'v')
     runs-on: windows-2022
     timeout-minutes: 15
     permissions:

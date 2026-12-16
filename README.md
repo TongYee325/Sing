@@ -4,11 +4,13 @@
 
 Windows x64 低延迟练歌耳返工具。戴上带麦克风的耳机，既可以听原声，也可以边唱边加 VST3 效果器。程序使用 C++20 和 WASAPI，无需安装任何插件。
 
+**[下载最新版 Sing.exe（Windows x64，免安装）](https://github.com/TongYee325/Sing/releases/latest/download/Sing.exe)** · [发行说明与 SHA-256 校验值](https://github.com/TongYee325/Sing/releases/latest)
+
 ![直通界面](assets/direct.png)
 
 ## 开始练歌
 
-首次使用请先[从源码构建](#从源码构建)，生成 Sing.exe。
+直接下载上方的 Sing.exe 即可运行。当前版本未做代码签名。需要自行编译时请参阅[从源码构建](#从源码构建)。
 
 1. 戴好耳机，先调低音量。打开 Sing.exe，确认输入输出属于同一副耳机。部分 USB 耳机在 Windows 中显示为「扬声器」。
 2. 边放伴奏边练歌，使用默认共享模式。只练人声可以试试独占极速。
