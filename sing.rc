@@ -1,1 +1,27 @@
 101 ICON "assets\\sing.ico"
+102 RCDATA "LICENSE"
+103 RCDATA "deps\\pluginterfaces\\LICENSE.txt"
+
+1 VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEOS 0x40004
+ FILETYPE 0x1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Sing - Low-latency vocal monitor"
+            VALUE "FileVersion", "1.0.0"
+            VALUE "OriginalFilename", "Sing.exe"
+            VALUE "ProductName", "Sing"
+            VALUE "ProductVersion", "1.0.0"
+            VALUE "LegalCopyright", "Copyright (c) 2026 TongYee325"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
